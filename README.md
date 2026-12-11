@@ -4,7 +4,9 @@ Blender (Cycles) bilan to'liq kod orqali yasalgan 25 soniyalik video: shahar ko'
 ko'rsatiladi. Hamma narsani Python skriptlari quradi: yo'llar, chiziqlar, binolar, svetoforlar, harakatdagi
 mashinalar, piyodalar va kabina. Sahnani qo'lda chizish shart emas.
 
-**Video:** tez orada [Releases](../../releases) bo'limida (1920×1080, 30 fps, 25 s).
+![Kadr](docs/preview.jpg)
+
+**Video:** [shahar-ichidagi-yol.mp4](../../releases/latest) (Releases, 1920×1080, 30 fps, 25 s, 39 MB).
 
 ## Sahnada nima bor
 
