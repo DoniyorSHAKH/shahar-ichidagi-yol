@@ -1,0 +1,11 @@
+# Blender output and caches
+out/
+*.blend
+*.blend1
+__pycache__/
+
+# third-party assets: fetched by tools/ (see README), not redistributed here
+assets/polyhaven/
+assets/humans/
+assets/vehicles/*/
+assets/vehicles/CREDITS.md

@@ -1,0 +1,361 @@
+{
+ "bus_city": {
+  "uid": "db924d4c498c4c09b4ba907b88544df3",
+  "name": "2017_Hyundai  Blue City(Low)",
+  "url": "https://sketchfab.com/3d-models/2017-hyundai-blue-citylow-db924d4c498c4c09b4ba907b88544df3",
+  "author": "bukgu6tv",
+  "license": "CC Attribution",
+  "kind": "bus",
+  "length": 11.0,
+  "author_url": "https://sketchfab.com/bukgu6tv",
+  "use": false,
+  "instead": [
+   "bus_elec",
+   "bus_solaris"
+  ]
+ },
+ "bus_town": {
+  "uid": "14fe03d792914d51b6c6250b393c44fd",
+  "name": "Generic Town Bus",
+  "url": "https://sketchfab.com/3d-models/generic-town-bus-14fe03d792914d51b6c6250b393c44fd",
+  "author": "own.guest",
+  "license": "CC Attribution",
+  "kind": "bus",
+  "length": 10.5,
+  "author_url": "https://sketchfab.com/own.guest",
+  "yaw": 0,
+  "paint": [
+   "standard"
+  ],
+  "recolor_mode": "replace"
+ },
+ "bus_mini": {
+  "uid": "5001010220954384a926756f0cfd1c4e",
+  "name": "2017 Hyundai County",
+  "url": "https://sketchfab.com/3d-models/2017-hyundai-county-5001010220954384a926756f0cfd1c4e",
+  "author": "asian3dmodel",
+  "license": "CC Attribution",
+  "kind": "bus",
+  "length": 7.0,
+  "author_url": "https://sketchfab.com/nguyenhoanglam20100609"
+ },
+ "bus_coach": {
+  "uid": "35d2d9c202674cac883464629082fdb3",
+  "name": "Cee NewOne 1200 Mercedes-Benz O-500RS BlueTec 5",
+  "url": "https://sketchfab.com/3d-models/cee-newone-1200-mercedes-benz-o-500rs-bluetec-5-35d2d9c202674cac883464629082fdb3",
+  "author": "CR3D Modelagens",
+  "license": "CC Attribution",
+  "kind": "bus",
+  "length": 12.2,
+  "author_url": "https://sketchfab.com/cr3dmods",
+  "recolor": false
+ },
+ "taxi_sonata": {
+  "uid": "c435ef02b27140e2a5f800c622bb4c04",
+  "name": "2017 Hyundai Sonata  Hybrid",
+  "url": "https://sketchfab.com/3d-models/2017-hyundai-sonata-hybrid-c435ef02b27140e2a5f800c622bb4c04",
+  "author": "m3ika",
+  "license": "CC Attribution",
+  "kind": "sedan",
+  "length": 4.86,
+  "author_url": "https://sketchfab.com/m3ika3D",
+  "yaw": 180,
+  "tail": [
+   "Material.006"
+  ]
+ },
+ "sedan_generic": {
+  "uid": "58c33766470d46e7b2aed542650494e5",
+  "name": "Generic Sedan Car",
+  "url": "https://sketchfab.com/3d-models/generic-sedan-car-58c33766470d46e7b2aed542650494e5",
+  "author": "MMC Works",
+  "license": "CC Attribution",
+  "kind": "sedan",
+  "length": 4.8,
+  "author_url": "https://sketchfab.com/mmcworks",
+  "yaw": 180,
+  "paint": [
+   "Car_Paint_-_All_Colors"
+  ],
+  "recolor_mode": "replace",
+  "tail": [
+   "Glass_-_Red",
+   "Glass_-_Red_-_Rough"
+  ]
+ },
+ "sedan_camry": {
+  "uid": "236a5a6e2fa6420fbdf641f4800cd544",
+  "name": "Toyota Camry 2020",
+  "url": "https://sketchfab.com/3d-models/toyota-camry-2020-236a5a6e2fa6420fbdf641f4800cd544",
+  "author": "ItsDiyor",
+  "license": "CC Attribution",
+  "kind": "sedan",
+  "length": 4.88,
+  "author_url": "https://sketchfab.com/ItsDiyor",
+  "yaw": 180
+ },
+ "sedan_corolla": {
+  "uid": "36f95efb0585464cae43a25a3b3392e8",
+  "name": "2014 Toyota Corolla E180 EU (with interior)",
+  "url": "https://sketchfab.com/3d-models/2014-toyota-corolla-e180-eu-with-interior-36f95efb0585464cae43a25a3b3392e8",
+  "author": "Armored Wave",
+  "license": "CC Attribution",
+  "kind": "sedan",
+  "length": 4.62,
+  "author_url": "https://sketchfab.com/armoredwave",
+  "yaw": 180
+ },
+ "sedan_k5": {
+  "uid": "6fc788c08348419d92588f2f541c5b50",
+  "name": "Kia optima k5",
+  "url": "https://sketchfab.com/3d-models/kia-optima-k5-6fc788c08348419d92588f2f541c5b50",
+  "author": "dannzjs",
+  "license": "CC Attribution",
+  "kind": "sedan",
+  "length": 4.9,
+  "author_url": "https://sketchfab.com/dannzjs",
+  "keep_x": "pos",
+  "paint": [
+   "insta_ua1k.006"
+  ],
+  "recolor_mode": "replace"
+ },
+ "sedan_sonata_old": {
+  "uid": "d07c8d3c2a7a4d7b91f6c1196241061d",
+  "name": "Photoscanned Hyundai Sonata",
+  "url": "https://sketchfab.com/3d-models/photoscanned-hyundai-sonata-d07c8d3c2a7a4d7b91f6c1196241061d",
+  "author": "Spiicy",
+  "license": "CC Attribution",
+  "kind": "sedan",
+  "length": 4.75,
+  "author_url": "https://sketchfab.com/spiiiiicy",
+  "use": false,
+  "instead": [
+   "sedan_k5",
+   "sedan_camry",
+   "sedan_corolla"
+  ]
+ },
+ "suv_kona": {
+  "uid": "343a128d7284471b91e7c4575910722e",
+  "name": "Hyundai Kona",
+  "url": "https://sketchfab.com/3d-models/hyundai-kona-343a128d7284471b91e7c4575910722e",
+  "author": "Mona x Supercars",
+  "license": "CC Attribution",
+  "kind": "suv",
+  "length": 4.2,
+  "author_url": "https://sketchfab.com/Car2022",
+  "paint": [
+   "2019_Hyundai_Encino_Kona_EV_CeramicBlue",
+   "2019_Hyundai_Encino_Kona_EV_Doors"
+  ],
+  "recolor_mode": "replace"
+ },
+ "suv_sportage": {
+  "uid": "e5e87f711d0a444fb8210e99933b3bf2",
+  "name": "KIA Sportage MK3 2010-2018",
+  "url": "https://sketchfab.com/3d-models/kia-sportage-mk3-2010-2018-e5e87f711d0a444fb8210e99933b3bf2",
+  "author": "Merc_TV",
+  "license": "CC Attribution",
+  "kind": "suv",
+  "length": 4.44,
+  "author_url": "https://sketchfab.com/szymonpasterczyk",
+  "paint": [
+   "ChassisSportage"
+  ],
+  "recolor_mode": "replace",
+  "tail": [
+   "Sportage_taillight",
+   "FonarizadnizSportage"
+  ],
+  "wheels": {
+   "axles": [
+    1.3,
+    -1.28
+   ],
+   "track": 0.7,
+   "r": 0.33,
+   "width": 0.21
+  },
+  "use": false,
+  "instead": [
+   "suv_kona"
+  ]
+ },
+ "truck_box": {
+  "uid": "b0e8788b6b774fe3a18eda1895a2b8fe",
+  "name": "Box-truck",
+  "url": "https://sketchfab.com/3d-models/box-truck-b0e8788b6b774fe3a18eda1895a2b8fe",
+  "author": "Cristian Rus",
+  "license": "CC Attribution",
+  "kind": "truck",
+  "length": 7.0,
+  "author_url": "https://sketchfab.com/CristianRus",
+  "yaw": 180
+ },
+ "truck_fuso": {
+  "uid": "34ade13df9c543d3b5709b2f2f971b2e",
+  "name": "2006 Mitsubishi Fuso",
+  "url": "https://sketchfab.com/3d-models/2006-mitsubishi-fuso-34ade13df9c543d3b5709b2f2f971b2e",
+  "author": "tonielpro520",
+  "license": "CC Attribution",
+  "kind": "truck",
+  "length": 7.5,
+  "author_url": "https://sketchfab.com/tonielpro520",
+  "yaw": 180
+ },
+ "truck_dump": {
+  "uid": "781c616da8f44982a59cb3fc3fa67f98",
+  "name": "Dump Truck",
+  "url": "https://sketchfab.com/3d-models/dump-truck-781c616da8f44982a59cb3fc3fa67f98",
+  "author": "ElectroNick",
+  "license": "CC Attribution",
+  "kind": "truck",
+  "length": 8.0,
+  "author_url": "https://sketchfab.com/ElectroNick",
+  "yaw": 180
+ },
+ "truck_tanker": {
+  "uid": "0bfeafdb2eb94612ad89ea2e794cf249",
+  "name": "Tanker Truck",
+  "url": "https://sketchfab.com/3d-models/tanker-truck-0bfeafdb2eb94612ad89ea2e794cf249",
+  "author": "ezbreneman",
+  "license": "CC Attribution",
+  "kind": "truck",
+  "length": 9.5,
+  "author_url": "https://sketchfab.com/ezbreneman",
+  "yaw": 180,
+  "use": false,
+  "instead": [
+   "truck_fuso"
+  ]
+ },
+ "scooter_pcx": {
+  "uid": "cb4b2c153e204b88bd3848af1157eb47",
+  "name": "Honda PCX",
+  "url": "https://sketchfab.com/3d-models/honda-pcx-cb4b2c153e204b88bd3848af1157eb47",
+  "author": "DevanirGrau",
+  "license": "CC Attribution",
+  "kind": "motorcycle",
+  "length": 1.93,
+  "author_url": "https://sketchfab.com/devanirgrau",
+  "seat": [
+   0.0,
+   -0.22,
+   0.76
+  ]
+ },
+ "scooter_xmax": {
+  "uid": "b91a844ea42740f8a298574975806445",
+  "name": "Yamaha XMAX – Low Poly / Game Ready 3D Model",
+  "url": "https://sketchfab.com/3d-models/yamaha-xmax-low-poly-game-ready-3d-model-b91a844ea42740f8a298574975806445",
+  "author": "KidBi-Gaming",
+  "license": "CC Attribution",
+  "kind": "motorcycle",
+  "length": 2.2,
+  "author_url": "https://sketchfab.com/KidBi-Gaming",
+  "yaw": 180,
+  "seat": [
+   0.0,
+   -0.28,
+   0.8
+  ]
+ },
+ "moto_ninja": {
+  "uid": "4af2b6840b8045a5af5e8df8a85f04fa",
+  "name": "Kawasaki ninja ZX-6R",
+  "url": "https://sketchfab.com/3d-models/kawasaki-ninja-zx-6r-4af2b6840b8045a5af5e8df8a85f04fa",
+  "author": "valvetin",
+  "license": "CC Attribution",
+  "kind": "motorcycle",
+  "length": 2.03,
+  "author_url": "https://sketchfab.com/valvetin",
+  "yaw": 180,
+  "seat": [
+   0.0,
+   -0.22,
+   0.83
+  ]
+ },
+ "quad": {
+  "uid": "2eb658cc24074f158e47395493bd6308",
+  "name": "Suzuki quadzilla 500",
+  "url": "https://sketchfab.com/3d-models/suzuki-quadzilla-500-2eb658cc24074f158e47395493bd6308",
+  "author": "Res1n",
+  "license": "CC Attribution",
+  "kind": "quad",
+  "length": 1.85,
+  "author_url": "https://sketchfab.com/Res1n"
+ },
+ "pickup_s10": {
+  "uid": "f29928031bbe4fe2bb5f09c31dff78f0",
+  "name": "Chevy S10 pickup 1990 (clean)",
+  "url": "https://sketchfab.com/3d-models/chevy-s10-pickup-1990-clean-f29928031bbe4fe2bb5f09c31dff78f0",
+  "author": "zhe_kan",
+  "license": "CC Attribution",
+  "kind": "pickup",
+  "length": 4.6,
+  "author_url": "https://sketchfab.com/zhe_kan",
+  "yaw": 180,
+  "tail": [
+   "Light_rear"
+  ]
+ },
+ "pack_generic": {
+  "uid": "20f9af9b8a404d5cb022ac6fe87f21f5",
+  "name": "Generic passenger car pack",
+  "url": "https://sketchfab.com/3d-models/generic-passenger-car-pack-20f9af9b8a404d5cb022ac6fe87f21f5",
+  "author": "Comrade1280",
+  "license": "CC Attribution",
+  "kind": "pack",
+  "length": null,
+  "author_url": "https://sketchfab.com/comrade1280",
+  "use": false
+ },
+ "bus_elec": {
+  "uid": "6ad252e20f004a3bbfb2d6e1dae62192",
+  "name": "Hyundai Elec City FCEV 2022",
+  "url": "https://sketchfab.com/3d-models/hyundai-elec-city-fcev-2022-6ad252e20f004a3bbfb2d6e1dae62192",
+  "author": "Abdelrahman Elbaqsawi 🇵🇸🇪🇬",
+  "license": "CC Attribution",
+  "kind": "bus",
+  "length": 11.0,
+  "author_url": "https://sketchfab.com/abdelrahmanbesso82",
+  "paint": [
+   "Material"
+  ],
+  "recolor_mode": "hue"
+ },
+ "bus_solaris": {
+  "uid": "e0923c9c9ce544988803e4c4077c87ac",
+  "name": "2025 Solaris Urbino 10.5",
+  "url": "https://sketchfab.com/3d-models/2025-solaris-urbino-105-e0923c9c9ce544988803e4c4077c87ac",
+  "author": "tonielpro520",
+  "license": "CC Attribution",
+  "kind": "bus",
+  "length": 10.5,
+  "author_url": "https://sketchfab.com/tonielpro520",
+  "paint": [
+   "Color_L11",
+   "Color_M00"
+  ],
+  "recolor_mode": "replace"
+ },
+ "tractor": {
+  "uid": "d891c103cddd44b69d1357c832d9ad56",
+  "name": "Weathered Tractor",
+  "kind": "tractor",
+  "length": 3.6,
+  "recolor": false,
+  "license": "CC Attribution",
+  "author": "Dmitriy Korotkov",
+  "author_url": "https://sketchfab.com/ArtDmitriyK",
+  "url": "https://sketchfab.com/3d-models/weathered-tractor-d891c103cddd44b69d1357c832d9ad56",
+  "yaw": 180,
+  "seat": [
+   0.0,
+   -0.78,
+   1.09
+  ]
+ }
+}
